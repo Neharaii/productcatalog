@@ -1,0 +1,81 @@
+.card {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card-img-top {
+  width: 100%;
+  height: auto;
+}
+
+.card-body {
+  padding: 10px;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+.product-card {
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.product-img {
+  height: 200px;
+  object-fit: cover;
+}
+/* App.css */
+
+body {
+  background-color: #1e1e1e; /* dark gray/blackish background */
+  color: #f5f5f5;           /* light text for contrast */
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  padding: 20px;
+}
+
+.card {
+  background-color: #2a2a2a; /* slightly lighter than background */
+  color: #fff;
+  border: none;
+}
+
+.card img {
+  object-fit: cover;
+}
+
+.btn-primary {
+  background-color: #4a90e2;
+  border: none;
+}
+
+.filter select,
+.search-bar input {
+  background-color: #3a3a3a;
+  color: #fff;
+  border: 1px solid #555;
+}
+
+.filter label {
+  color: #f5f5f5;
+}
+
+
+
+
